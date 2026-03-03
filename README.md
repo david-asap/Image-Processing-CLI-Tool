@@ -1,8 +1,7 @@
-# 🖼️ Mini Image Editor — Command-Line Photoshop
+# Mini Image Editor — Command-Line Photoshop
 
 A lightweight **command-line image processing tool** written in **C**, capable of loading, editing, and saving images in **PGM** (grayscale) and **PPM** (color) formats, both in ASCII and binary encoding.
 
-> 📚 Built as a first-year university assignment — Politehnica University of Bucharest.
 
 ---
 
@@ -102,7 +101,3 @@ The project is implemented in a single `tema3.c` file organized into well-separa
 - **Binary I/O** — File position tracking (`ftell`/`fseek`) ensures correct transition between text header and binary pixel data
 
 ---
-
-## 📝 License
-
-This project was developed for educational purposes as part of the **Computer Programming and Programming Languages** course (PCLP) at **Politehnica University of Bucharest**.
